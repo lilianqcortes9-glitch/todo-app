@@ -1,0 +1,2 @@
+DATABASE_URL=postgresql://pgadmin:CgrLab2026!@cgrdb.
+postgres.database.azure.com/tododb?sslmode=require

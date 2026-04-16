@@ -1,0 +1,1 @@
+# Punto de entrada: Flask app + rutas HTTP

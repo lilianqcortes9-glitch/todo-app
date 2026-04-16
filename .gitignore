@@ -1,0 +1,13 @@
+cat > .gitignore << 'EOF'
+.env
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+EOF
+
+# Agregar todos los archivos al área de staging
+git add .
+
+# Crear el primer commit
+git commit -m "feat: initial monolithic todo app"
